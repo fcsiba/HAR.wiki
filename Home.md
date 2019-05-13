@@ -1,4 +1,6 @@
-Welcome to the HAR wiki!
+# ## INTRODUCTION
+***
+
 
 The project consists of detecting activities that are done unconsciously when a person is anxious. The aim of this project is to simulate a smartwatch which will identify these activities and send a signal to the individual to stop them from doing it. Our web app will be based on body-focused repetitive behaviors (BFRBs) such as nail biting, foot tapping, smoking etc. 
 We used two smarts phones for this purpose. The sensors of the smartphone such as accelerometer, gyroscope and magnetometer. We will be using a neural network to identify these activities. 
